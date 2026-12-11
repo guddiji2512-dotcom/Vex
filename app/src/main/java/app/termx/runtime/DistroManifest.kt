@@ -59,7 +59,7 @@ object DistroManifest {
             val sha256 = arch.getString("sha256")
             require(sha256.matches(Regex("[a-fA-F0-9]{64}"))) { "Invalid SHA-256 digest" }
             require(arch.getInt("minAppVersion") <= BuildConfig.VERSION_CODE) {
-                "Distro requires a newer TermX version"
+                "Distro requires a newer Vex version"
             }
             packages += RootfsPackage(
                 distroId = id,

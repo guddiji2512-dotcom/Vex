@@ -143,7 +143,7 @@ class TerminalBackend(
 
     override fun onCopyTextToClipboard(session: TerminalSession, text: String) {
         if (text.isEmpty()) return
-        clipboard().setPrimaryClip(ClipData.newPlainText("TermX terminal", text))
+        clipboard().setPrimaryClip(ClipData.newPlainText("Vex terminal", text))
     }
 
     override fun onPasteTextFromClipboard(session: TerminalSession?) {

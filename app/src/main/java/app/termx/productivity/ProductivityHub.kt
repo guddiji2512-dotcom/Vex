@@ -67,7 +67,7 @@ fun ProductivityHub(
 ) {
     Column(Modifier.fillMaxSize().padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-            Text("TermX", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
+            Text("Vex", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)
             TextButton(onClick = onBack) { Text(stringResource(R.string.hub_back)) }
         }
         when (page) {

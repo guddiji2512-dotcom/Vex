@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">TermX</string>
+    <string name="app_name">Vex</string>
 
     <!-- Landing screen -->
     <string name="landing_settings">Settings</string>
@@ -51,7 +51,7 @@
     <string name="settings_github_login">Login with GitHub</string>
     <string name="settings_github_logout">Logout from GitHub</string>
     <string name="settings_section_default_distro">DEFAULT DISTRO</string>
-    <string name="settings_default_distro_desc">Opens when you start TermX</string>
+    <string name="settings_default_distro_desc">Opens when you start Vex</string>
     <string name="settings_download_to_use">Download to use</string>
     <string name="settings_badge_default">DEFAULT</string>
     <string name="settings_badge_set">SET</string>
@@ -163,8 +163,8 @@
     <string name="hub_downloads_requires">Downloads browsing requires Android 10 or newer.</string>
 
     <!-- Main activity -->
-    <string name="dialog_storage_title">Storage access for TermX</string>
-    <string name="dialog_storage_text">TermX can optionally access shared device storage so Linux tools can read your files. This is not required to use the terminal; you can enable it later in Storage Health. Granting it lets distros read shared files under /root/storage/shared.</string>
+    <string name="dialog_storage_title">Storage access for Vex</string>
+    <string name="dialog_storage_text">Vex can optionally access shared device storage so Linux tools can read your files. This is not required to use the terminal; you can enable it later in Storage Health. Granting it lets distros read shared files under /root/storage/shared.</string>
     <string name="action_allow">Allow</string>
     <string name="action_not_now">Not now</string>
     <string name="reconnecting">Reconnecting to your terminal…</string>
@@ -199,12 +199,12 @@
     <string name="msg_all_files_settings_failed">Could not open All-files settings</string>
     <string name="msg_start_distro_failed">Could not start %1$s</string>
     <plurals name="msg_imported_files">
-        <item quantity="one">Imported %1$d shared file into TermX shared storage.</item>
-        <item quantity="other">Imported %1$d shared files into TermX shared storage.</item>
+        <item quantity="one">Imported %1$d shared file into Vex shared storage.</item>
+        <item quantity="other">Imported %1$d shared files into Vex shared storage.</item>
     </plurals>
 
     <!-- Session notification -->
-    <string name="notif_title">TermX terminal</string>
+    <string name="notif_title">Vex terminal</string>
     <string name="notif_channel_name">Terminal sessions</string>
     <string name="notif_open">Open</string>
     <string name="notif_new_session">New session</string>

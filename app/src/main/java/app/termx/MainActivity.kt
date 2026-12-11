@@ -978,7 +978,7 @@ class MainActivity : ComponentActivity() {
         } catch (failure: Exception) {
             restoringSavedSession = false
             storageMessage = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S && failure is ForegroundServiceStartNotAllowedException) {
-                "Android blocked the background service start. Open TermX and tap Start again."
+                "Android blocked the background service start. Open Vex and tap Start again."
             } else {
                 failure.message ?: "Could not start the terminal session service."
             }

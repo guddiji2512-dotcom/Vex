@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">TermX</string>
+    <string name="app_name">Vex</string>
 
     <!-- 选择系统 -->
     <string name="landing_settings">设置</string>
@@ -51,7 +51,7 @@
     <string name="settings_github_login">使用 GitHub 登录</string>
     <string name="settings_github_logout">退出 GitHub 登录</string>
     <string name="settings_section_default_distro">默认系统</string>
-    <string name="settings_default_distro_desc">启动 TermX 时打开</string>
+    <string name="settings_default_distro_desc">启动 Vex 时打开</string>
     <string name="settings_download_to_use">下载后可用</string>
     <string name="settings_badge_default">默认</string>
     <string name="settings_badge_set">设为默认</string>
@@ -163,8 +163,8 @@
     <string name="hub_downloads_requires">浏览下载目录需要 Android 10 或更高版本。</string>
 
     <!-- 主界面 -->
-    <string name="dialog_storage_title">授予 TermX 存储访问权限</string>
-    <string name="dialog_storage_text">TermX 可以选择访问设备共享存储，让你的 Linux 工具读取文件。使用终端并不需要这一权限，之后也可以在“存储状态”里开启。授予后，各系统可以读取 /root/storage/shared 下的共享文件。</string>
+    <string name="dialog_storage_title">授予 Vex 存储访问权限</string>
+    <string name="dialog_storage_text">Vex 可以选择访问设备共享存储，让你的 Linux 工具读取文件。使用终端并不需要这一权限，之后也可以在“存储状态”里开启。授予后，各系统可以读取 /root/storage/shared 下的共享文件。</string>
     <string name="action_allow">允许</string>
     <string name="action_not_now">稍后再说</string>
     <string name="reconnecting">正在重新连接终端…</string>
@@ -199,11 +199,11 @@
     <string name="msg_all_files_settings_failed">无法打开全部文件访问设置</string>
     <string name="msg_start_distro_failed">无法启动 %1$s</string>
     <plurals name="msg_imported_files">
-        <item quantity="other">已导入 %1$d 个共享文件到 TermX 共享存储。</item>
+        <item quantity="other">已导入 %1$d 个共享文件到 Vex 共享存储。</item>
     </plurals>
 
     <!-- 会话通知 -->
-    <string name="notif_title">TermX 终端</string>
+    <string name="notif_title">Vex 终端</string>
     <string name="notif_channel_name">终端会话</string>
     <string name="notif_open">打开</string>
     <string name="notif_new_session">新建会话</string>
